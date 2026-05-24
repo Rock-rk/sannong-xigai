@@ -1085,7 +1085,7 @@ function renderHome() {
     <section class="hero">
       <div class="hero-content hero-content-center">
         <p class="eyebrow">三农政策 · 乡村振兴 · 职业画像</p>
-        <h1>三农政策的乡村振兴职业画像测试</h1>
+        <h1>三农政策下的乡村振兴职业画像测试</h1>
         <p class="lead">通过测试了解自己更适合承担的乡村振兴角色。</p>
         <div class="actions">
           ${buttonLink("开始职业测试", "#/persona")}
